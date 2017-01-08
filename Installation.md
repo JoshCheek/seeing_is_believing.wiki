@@ -44,4 +44,4 @@ What now?
 You'll want to do one of these:
 
 * [Integrate](Editor-Integration) it with your editor
-* Use it as a library
+* Use it as a [library](Library-example)
