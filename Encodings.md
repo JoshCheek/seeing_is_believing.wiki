@@ -1,6 +1,3 @@
-Encodings
-=========
-
 Status
 ------
 
