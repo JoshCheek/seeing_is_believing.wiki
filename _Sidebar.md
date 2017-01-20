@@ -1,1 +1,4 @@
-[[_TOC_]]
+Sidebar Test
+
+- one
+  - two
