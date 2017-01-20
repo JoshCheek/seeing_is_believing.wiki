@@ -1,5 +1,9 @@
-Welcome to the seeing_is_believing wiki!
+## Welcome to the seeing_is_believing wiki!
 
 <p align="center">
-  <img src="https://cloud.githubusercontent.com/assets/2160186/22156276/93093eee-df00-11e6-808e-09fb152ea4b4.png?raw=true" alt="SiB Frog"/>
+  <img src="https://github.com/JoshCheek/seeing_is_believing/blob/master/docs/frog-brown.png?raw=true" alt="SiB Frog"/>
 </p>
+
+This wiki will hold extra information that would not fit / didn't really belong in the README. It will be growing over time as we close out issues and document more information.
+
+
