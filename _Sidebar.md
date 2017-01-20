@@ -1,5 +1,6 @@
 ## Wiki Table of Contents
 
+- [Home](https://github.com/JoshCheek/seeing_is_believing/wiki)
 - [Install](https://github.com/JoshCheek/seeing_is_believing/wiki/Installation)
   - [Integrate with your editor](https://github.com/JoshCheek/seeing_is_believing/wiki/Editor-Integration)
   - [Set up it up for development work](https://github.com/JoshCheek/seeing_is_believing/wiki/Setting-it-up-for-Development)
