@@ -22,3 +22,9 @@
 * Package Ruby with the editor downloads so that they don't require you to know so much to set it up.
 * Allow user to set marker
 * Maybe rename xmpfilter style, not many people know what that is, so the name doesn't help users
+* [Change the event consumer to allow multiple event streams](https://github.com/JoshCheek/seeing_is_believing/issues/107)
+* [Don't align values if there's too much whitespace](https://github.com/JoshCheek/seeing_is_believing/issues/89)
+* [Maybe idea for a better evaluator](https://github.com/JoshCheek/seeing_is_believing/issues/67)
+* [Use backtrace location](https://github.com/JoshCheek/seeing_is_believing/issues/57)
+* [Get it working for JRuby and Rubinius](https://github.com/JoshCheek/seeing_is_believing/issues/31)
+* [Allow arbitrary flags to be passed to the bin](https://github.com/JoshCheek/seeing_is_believing/issues/30)
