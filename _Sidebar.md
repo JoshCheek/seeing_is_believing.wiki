@@ -9,3 +9,9 @@
   - [Use on the command line](https://github.com/JoshCheek/seeing_is_believing/wiki/Command-Line-Usage)
 - [Features](https://github.com/JoshCheek/seeing_is_believing/tree/master/features)
   - [Potential Future Features](https://github.com/JoshCheek/seeing_is_believing/wiki/Potential-future-features)
+
+### Appendix
+
+To Do
+- How To Search GitHub Wiki / Repo
+- Related Projects - Visualizing Code
