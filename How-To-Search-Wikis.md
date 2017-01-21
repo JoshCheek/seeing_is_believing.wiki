@@ -4,6 +4,6 @@
 
 
 
-2. Look under the "Wiki" tab on left to filter results to just wiki entries
+2. Look under the "Wikis" tab on left to filter results to just wiki entries
 
   - ![search 2](https://cloud.githubusercontent.com/assets/2160186/22171431/eca31eec-df5b-11e6-83d0-9bb0e27be357.png)
