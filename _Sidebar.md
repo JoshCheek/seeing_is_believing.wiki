@@ -14,4 +14,4 @@
 
 To Do
 - [How To Search GitHub Wikis](https://github.com/JoshCheek/seeing_is_believing/wiki/How-To-Search-Wikis)
-- Related Projects - Visualizing Code
+- [Related Projects - Visualizing Code](https://github.com/JoshCheek/seeing_is_believing/wiki/Related-Projects)
