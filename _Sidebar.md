@@ -13,5 +13,5 @@
 ### Appendix
 
 To Do
-- How To Search GitHub Wiki / Repo
+- [How To Search GitHub Wikis](https://github.com/JoshCheek/seeing_is_believing/wiki/How-To-Search-Wikis)
 - Related Projects - Visualizing Code
