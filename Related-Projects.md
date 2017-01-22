@@ -13,4 +13,4 @@ Here are some inspirations for SiB, as well as other projects that may be of int
 - [Data Visualization Toolkit: Using JavaScript, Rails™, and Postgres to Present Data and Geospatial Information](http://datavisualizationtoolkit.com/)
 - [Ruby-Graphviz](https://github.com/glejeune/Ruby-Graphviz) - Ruby interface to the GraphViz graphing tool
 
-Have more projects for this wiki page? Please submit them via an issue.
+Have more projects for this wiki page? Please submit them [via an issue](https://github.com/JoshCheek/seeing_is_believing/issues).
