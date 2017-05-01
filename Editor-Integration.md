@@ -1,4 +1,5 @@
 * [Atom](https://github.com/JoshCheek/atom-seeing-is-believing) (the most polished and most likely to work without really needing to understand how things are wired together)
+* [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=brandoncc.vscode-seeing-is-believing)
 * [Sublime 2 and 3](https://github.com/JoshCheek/sublime-text-2-and-3-seeing-is-believing) (works reasonably, but isn't integrated with the package manager)
 * [TextMate 1](https://github.com/JoshCheek/text_mate_1-seeing-is_believing)
 * [TextMate 2](https://github.com/JoshCheek/text_mate_2-seeing-is_believing) (TM2 is actually looking really nice these days -- Josh Cheek, 18 Feb 2015)
