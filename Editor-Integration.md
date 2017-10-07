@@ -18,8 +18,7 @@ Personally, I had difficulty with them, but this configuration has gotten me pre
 ```viml
 " ===== Seeing Is Believing =====
 " Assumes you have a Ruby with SiB available in the PATH
-" If it doesn't work, you may need to `gem install seeing_is_believing -v 3.0.0.beta.6`
-" ...yeah, current release is a beta, which won't auto-install
+" If it doesn't work, you may need to `gem install seeing_is_believing`
 
 " Annotate every line
   nmap <leader>b :%!seeing_is_believing --timeout 12 --line-length 500 --number-of-captures 300 --alignment-strategy chunk<CR>;
