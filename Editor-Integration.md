@@ -10,10 +10,9 @@ Vim
 
 These packages support SiB:
 
+* Personally, I had difficulty both of the below, I'm [this](https://github.com/JoshCheek/dotfiles/blob/fda95cb9bff8d3caddea51402b64be8a82afeee9/vimrc#L131-L186) configuration currently. Note that I run vim from the command line, so it inherits my shell's environment variables. Also, the toggle command is bound to return, which is pretty aggressive, you might change that if it gets in your way.
 * [vim-seeing-is-believing](https://github.com/hwartig/vim-seeing-is-believing)
 * [vim-ruby-xmpfilter](https://github.com/t9md/vim-ruby-xmpfilter)
-
-Personally, I had difficulty with them, but [this](https://github.com/JoshCheek/dotfiles/blob/fda95cb9bff8d3caddea51402b64be8a82afeee9/vimrc#L131-L186) configuration has gotten me pretty far (note that I run vim from the command line, so it inherits my shell's environment variables). Also, that toggle command is bound to return, which is pretty aggressive, you might change that if it gets in your way.
 
 
 Emacs Integration
