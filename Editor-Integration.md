@@ -10,7 +10,7 @@ Vim
 
 These packages support SiB:
 
-* Personally, I had difficulty both of the below, I'm [this](https://github.com/JoshCheek/dotfiles/blob/fda95cb9bff8d3caddea51402b64be8a82afeee9/vimrc#L131-L186) configuration currently. Note that I run vim from the command line, so it inherits my shell's environment variables. Also, the toggle command is bound to return, which is pretty aggressive, you might change that if it gets in your way.
+* Personally, I had difficulty both of the below, I'm using [this](https://github.com/JoshCheek/dotfiles/blob/ce7c47d14e4ae4ff2d736607efb515c75c3e00e4/vimrc#L131-L190) configuration currently. Note that I run vim from the command line, so it inherits my shell's environment variables. Also, the toggle command is bound to return, which is pretty aggressive, you might change that if it gets in your way. I've been told the `function` thing only works on vim 8. If you can't upgrade, you should be able to duplicate the cursor saving code and put the different functions inline within it.
 * [vim-seeing-is-believing](https://github.com/hwartig/vim-seeing-is-believing)
 * [vim-ruby-xmpfilter](https://github.com/t9md/vim-ruby-xmpfilter)
 
