@@ -35,3 +35,14 @@ of seeing_is_believing."
 ```
 
 It lets you call `seeing-is-believing` to replace the current region or current buffer contents with the output of running it through `seeing_is_believing`.
+
+Nano
+----
+
+[GNU nano 7.0](https://www.nano-editor.org/news.php) added a feature where a keybinding can now perform multiple actions sequentially. This makes it possible to run things like `seeing_is_believing` with a single keypress. For example, to use the F5 key to run the whole buffer through SiB, put the following in your `.nanorc` file:
+
+`bind F5 "{execute}| seeing_is_believing {enter}" main`
+
+If you use nano in Multibuffer mode then use the following instead (otherwise the results will be placed in a new buffer every time, rather than replacing the contents of the original buffer):
+
+`bind F5 "{execute}{flipnewbuffer}| seeing_is_believing {enter}" main`
