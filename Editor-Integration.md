@@ -41,14 +41,18 @@ Nano
 
 [GNU nano 7.0](https://www.nano-editor.org/news.php) added a feature where a keybinding can now perform multiple actions sequentially. This makes it possible to run things like `seeing_is_believing` with a single keypress. For example, to use the <kbd>F5</kbd> key to run the whole buffer through SiB, put the following in your `.nanorc` file:
 
-* `bind F5 "{execute}| seeing_is_believing; [ $? -le 1 ]{enter}" main`
-* If you use nano with the feature to allow multiple open buffers in same session enabled (`set multibuffer`) then use the following instead (otherwise the annotated code will be placed in a new buffer every time, rather than replacing the contents of the original buffer):
-  * `bind F5 "{execute}{flipnewbuffer}| seeing_is_believing; [ $? -le 1 ]{enter}" main`
+`bind F5 "{execute}| seeing_is_believing; [ $? -le 1 ]{enter}" main`
 
-Also, here is a keybinding on the separate key <kbd>F8</kbd> which removes all SiB annotations from the buffer:
+If you use nano with the feature to allow multiple open buffers in same session enabled (`set multibuffer`) then use the following instead (otherwise the annotated code will be placed in a new buffer every time, rather than replacing the contents of the original buffer):
 
-* `bind F8 "{replace}{regexp}# [=~>!]>.*{enter}{enter}a" main`
-* If you use nano with regular expression search mode enabled by default (`set regexp`) then use the following instead (otherwise the SiB annotations will not be found):
-  * `bind F8 "{replace}# [=~>!]>.*{enter}{enter}a" main`
+`bind F5 "{execute}{flipnewbuffer}| seeing_is_believing; [ $? -le 1 ]{enter}" main`
 
-See the [documentation for the .nanorc](https://www.nano-editor.org/dist/latest/nanorc.5.html) file for general reference.
+Additionally, here's what to put for a separate key <kbd>F8</kbd> which removes all SiB annotations from the buffer:
+
+`bind F8 "{execute}| seeing_is_believing --clean{enter}" main`
+
+or (for the same reason as before):
+
+`bind F8 "{execute}{flipnewbuffer}| seeing_is_believing --clean{enter}" main`
+
+See the [documentation for the .nanorc file](https://www.nano-editor.org/dist/latest/nanorc.5.html) for general reference.
